@@ -1,0 +1,3 @@
+ClipForge
+Developed by Lahiru Sanjika
+GitHub: https://github.com/lahirusanjika/ClipForge
